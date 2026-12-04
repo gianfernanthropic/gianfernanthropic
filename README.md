@@ -58,9 +58,15 @@ Monitoring-oriented project focused on equipment visibility and operational data
 ## Connect With Me
 
 <div align="center">
-<a href="https://github.com/gianfernanthropic"><img src="https://img.shields.io/badge/GitHub-gianfernanthropic-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
+
+<a href="https://www.instagram.com/gian_franthropic/"><img src="https://img.shields.io/badge/Instagram-%40gian__franthropic-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="https://www.linkedin.com/in/gianfernanda"><img src="https://img.shields.io/badge/LinkedIn-Gian%20Fernanda-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:gianfernanda31@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+
+<br/>
 
 📍 Surabaya, Indonesia
+
 </div>
 
 ---
