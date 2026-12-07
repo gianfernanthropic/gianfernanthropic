@@ -28,10 +28,10 @@ Passionate about building practical software and exploring intelligent systems. 
 ## Connect With Me
 
 <div align="center">
-<a href="https://www.linkedin.com/in/gianfernanda"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="32" alt="LinkedIn"/></a>&nbsp;&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/gianfernanda"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" width="32" alt="LinkedIn"/></a>&nbsp;&nbsp;&nbsp;
 <a href="https://www.instagram.com/gian_franthropic/"><img src="https://cdn.simpleicons.org/instagram/E4405F" width="32" alt="Instagram"/></a>&nbsp;&nbsp;&nbsp;
 <a href="mailto:gianfernanda31@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="32" alt="Email"/></a>&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/gianfernanthropic"><img src="https://cdn.simpleicons.org/github/181717" width="32" alt="GitHub"/></a>
+<a href="https://github.com/gianfernanthropic"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" width="32" alt="GitHub"/></a>
 
 <br/><br/>
 
