@@ -29,10 +29,10 @@ Passionate about building practical software and exploring intelligent systems. 
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/gianfernanda"><img src="https://img.shields.io/badge/-0A66C2?style=flat&logo=linkedin&logoColor=white" height="32" alt="LinkedIn"/></a>&nbsp;&nbsp;&nbsp;
-<a href="https://www.instagram.com/gian_franthropic/"><img src="https://img.shields.io/badge/-E4405F?style=flat&logo=instagram&logoColor=white" height="32" alt="Instagram"/></a>&nbsp;&nbsp;&nbsp;
-<a href="mailto:gianfernanda31@gmail.com"><img src="https://img.shields.io/badge/-EA4335?style=flat&logo=gmail&logoColor=white" height="32" alt="Email"/></a>&nbsp;&nbsp;&nbsp;
-<a href="https://github.com/gianfernanthropic"><img src="https://img.shields.io/badge/-181717?style=flat&logo=github&logoColor=white" height="32" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/gianfernanda"><img src="https://img.icons8.com/color/48/linkedin.png" width="32" alt="LinkedIn"/></a>&nbsp;&nbsp;&nbsp;
+<a href="https://www.instagram.com/gian_franthropic/"><img src="https://img.icons8.com/color/48/instagram-new.png" width="32" alt="Instagram"/></a>&nbsp;&nbsp;&nbsp;
+<a href="mailto:gianfernanda31@gmail.com"><img src="https://img.icons8.com/color/48/gmail-new.png" width="32" alt="Gmail"/></a>&nbsp;&nbsp;&nbsp;
+<img src="https://img.icons8.com/color/48/google-chrome.png" width="32" alt="Chrome"/>
 
 <br/><br/>
 
