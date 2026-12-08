@@ -38,6 +38,6 @@ Passionate about building practical software and exploring intelligent systems. 
 📍 Surabaya, Indonesia
 
 </div>
----
+<hr/>
 
 <div align="center"><sub>Curious mind • Continuous learner • Building with purpose</sub></div>
