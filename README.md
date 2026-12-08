@@ -6,7 +6,7 @@
 
 **Software Engineering • Artificial Intelligence • Computer Vision**
 
-I enjoy turning ideas into practical software and exploring how intelligent systems can solve real-world problems. I’m continuously learning through hands-on development, experimentation, and building useful digital products.
+I’m a Telecommunication Engineering student with a strong passion for software engineering and artificial intelligence. I enjoy turning ideas into practical applications, exploring intelligent systems, and continuously expanding my skills across software development and AI.
 
 </div>
 
