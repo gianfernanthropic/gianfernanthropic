@@ -6,7 +6,7 @@
 
 **Aspiring Software Engineer • AI Enthusiast**
 
-Currently studying Telecommunication Engineering, while actively pursuing my passion for software engineering and artificial intelligence. I enjoy building practical applications, experimenting with intelligent technologies, and turning ideas into meaningful digital solutions.
+I’m a Telecommunication Engineering student with a strong passion for software engineering and artificial intelligence. I enjoy turning ideas into practical applications, exploring intelligent systems, and continuously expanding my skills across software development and AI.
 
 </div>
 
