@@ -32,7 +32,6 @@ Passionate about building practical software and exploring intelligent systems. 
 <a href="https://www.linkedin.com/in/gianfernanda"><img src="https://img.icons8.com/color/48/linkedin.png" width="32" alt="LinkedIn"/></a>&nbsp;&nbsp;&nbsp;
 <a href="https://www.instagram.com/gian_franthropic/"><img src="https://img.icons8.com/color/48/instagram-new.png" width="32" alt="Instagram"/></a>&nbsp;&nbsp;&nbsp;
 <a href="mailto:gianfernanda31@gmail.com"><img src="https://img.icons8.com/color/48/gmail-new.png" width="32" alt="Gmail"/></a>&nbsp;&nbsp;&nbsp;
-<img src="https://img.icons8.com/color/48/google-chrome.png" width="32" alt="Chrome"/>
 
 <br/><br/>
 
