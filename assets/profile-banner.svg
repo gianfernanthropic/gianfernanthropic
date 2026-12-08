@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071426"/><stop offset=".55" stop-color="#0b1e39"/><stop offset="1" stop-color="#10152c"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#168bff" stop-opacity=".32"/><stop offset="1" stop-color="#168bff" stop-opacity="0"/></radialGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#38bdf8" stop-opacity="0"/><stop offset=".5" stop-color="#38bdf8" stop-opacity=".8"/><stop offset="1" stop-color="#818cf8" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1200" height="260" rx="18" fill="url(#bg)"/>
+<ellipse cx="900" cy="100" rx="360" ry="240" fill="url(#glow)"/>
+<g stroke="url(#line)" stroke-width="1.5" fill="none" opacity=".9">
+<path d="M650 35H820L900 115H1080L1160 35"/><path d="M700 225L810 115H930L1040 225H1180"/>
+<path d="M780 0V70L860 150V260"/><path d="M1000 0V80L1120 200"/>
+<path d="M610 180H760L820 240H1000"/>
+</g>
+<g fill="#67e8f9"><circle cx="820" cy="115" r="4"/><circle cx="900" cy="115" r="4"/><circle cx="930" cy="115" r="4"/><circle cx="1040" cy="225" r="4"/><circle cx="1120" cy="200" r="4"/></g>
+<g font-family="Inter,Segoe UI,Arial,sans-serif" fill="#f8fafc">
+<text x="70" y="104" font-size="18" letter-spacing="5" fill="#7dd3fc">ENGINEERING • SOFTWARE • AI</text>
+<text x="68" y="158" font-size="48" font-weight="700">Gian Fernanda</text>
+<text x="72" y="198" font-size="21" fill="#cbd5e1">Building software. Exploring AI. Solving real-world problems.</text>
+</g>
+<rect x="1" y="1" width="1198" height="258" rx="17" fill="none" stroke="#334155" stroke-opacity=".8"/>
+</svg>
